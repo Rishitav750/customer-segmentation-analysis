@@ -4,6 +4,12 @@ Which customers actually matter to an online retailer, and does the business kee
 
 The short version: revenue is more lopsided than I expected going in. The top segment, "Champions," makes up about **30% of customers but ~73% of revenue**. Retention is a separate story. Almost all the customer loss happens in the first month, and whoever survives that mostly stays.
 
+**View the full analysis (rendered):**
+
+[Notebook 1 - RFM segmentation](https://nbviewer.org/github/Rishitav750/customer-segmentation-analysis/blob/main/notebooks/01_rfm_segmentation.ipynb) 
+
+[Notebook 2 - Cohort retention](https://nbviewer.org/github/Rishitav750/customer-segmentation-analysis/blob/main/notebooks/02_cohort_retention.ipynb)
+
 ## The data
 
 UCI Online Retail: every transaction from a UK-based online gift shop between December 2010 and December 2011. ~540k rows before cleaning, ~398k after. It's a genuinely messy real-world dataset, with cancellations, returns, and a big chunk of rows missing a customer ID. Download notes are in `data/README.md`.
